@@ -60,7 +60,7 @@ export default function RuleManager({ rules, onAddRule, onDeleteRule }: RuleMana
                 </Button>
               </TooltipTrigger>
               <TooltipContent>
-                <p>Add Q&A pairs to customize the chatbot's behavior.</p>
+                <p>Add Q&amp;A pairs to customize the chatbot's behavior.</p>
               </TooltipContent>
             </Tooltip>
           </TooltipProvider>
